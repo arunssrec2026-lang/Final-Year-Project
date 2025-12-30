@@ -1,0 +1,7 @@
+{
+  "name": "SmartCampus Attendance",
+  "description": "Real-time analytics for smarter campuses with multilingual attendance tracking for classes, libraries, and faculty.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
