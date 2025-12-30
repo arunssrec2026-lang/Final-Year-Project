@@ -1,34 +1,49 @@
 
-export type LanguageCode = 'en' | 'ta' | 'hi' | 'ml' | 'kn' | 'te';
+export enum Language {
+  ENGLISH = 'en',
+  TAMIL = 'ta',
+  HINDI = 'hi',
+  MALAYALAM = 'ml',
+  KANNADA = 'kn',
+  TELUGU = 'te'
+}
+
+export type ModuleType = 'class' | 'library' | 'staff';
 
 export interface AttendanceRecord {
   id: string;
-  date: string;
-  time: string;
-  status: 'present' | 'absent' | 'late';
-  module: 'class' | 'library' | 'staff';
-  details: string;
+  name: string;
+  timestamp: string;
+  location: string;
+  status: 'Present' | 'Absent' | 'Late';
+  module: ModuleType;
 }
 
-export interface LanguageStrings {
+export interface User {
+  id: string;
+  name: string;
+  role: 'Student' | 'Staff' | 'Librarian';
+  avatar: string;
+}
+
+export interface TranslationStrings {
   title: string;
   dashboard: string;
+  attendance: string;
+  analytics: string;
+  settings: string;
   classAttendance: string;
   libraryAttendance: string;
   staffAttendance: string;
-  stats: string;
-  settings: string;
   checkIn: string;
   checkOut: string;
-  attendanceHistory: string;
-  insights: string;
-  getInsights: string;
-  loading: string;
-  noData: string;
+  welcome: string;
+  recentActivity: string;
+  viewDetails: string;
+  language: string;
+  smartInsights: string;
+  totalAttendance: string;
   present: string;
   absent: string;
   late: string;
-  selectLanguage: string;
 }
-
-export type Translations = Record<LanguageCode, LanguageStrings>;

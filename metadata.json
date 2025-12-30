@@ -1,7 +1,8 @@
 {
   "name": "SmartCampus Attendance",
-  "description": "Real-time analytics for smarter campuses with multilingual attendance tracking for classes, libraries, and faculty.",
+  "description": "A real-time analytics-driven attendance tracking system for smart campuses, featuring multi-module support (Class, Library, Staff) and multi-language capability.",
   "requestFramePermissions": [
-    "camera"
+    "camera",
+    "geolocation"
   ]
 }
